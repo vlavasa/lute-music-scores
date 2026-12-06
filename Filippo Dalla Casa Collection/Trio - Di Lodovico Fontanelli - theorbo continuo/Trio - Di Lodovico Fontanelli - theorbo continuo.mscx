@@ -10559,10 +10559,6 @@
               </FiguredBassItem>
             <eid>31EmTMA51EI_tcp25THMsJF</eid>
             </FiguredBass>
-          <Expression>
-            <eid>Tomt1JxvWPC_iKllf6zXteF</eid>
-            <text>Dmoll</text>
-            </Expression>
           <Chord>
             <eid>sbbqJW6LnKF_onkzE4TomHG</eid>
             <durationType>quarter</durationType>
@@ -10601,13 +10597,8 @@
             <eid>l+fvyAFc2sJ_p49mXbkBF3G</eid>
             </FiguredBass>
           <Expression>
-            <eid>w3YoKe3/DCK_dIJsrfeY1nK</eid>
-            <offset x="0.0771228" y="5.08426"/>
-            <text>Možná cis?</text>
-            </Expression>
-          <Expression>
             <eid>HwwCLbUxv7L_AZq28G5lyXI</eid>
-            <text>A dur?</text>
+            <text>A dur=c#?</text>
             </Expression>
           <Chord>
             <eid>5Ya9yQmGVME_gg98d9HObRC</eid>
@@ -18596,7 +18587,7 @@
         <voice>
           <Expression>
             <eid>FXoOWvusi4E_g2hBiPWo/wH</eid>
-            <text>--&gt; Fdur?</text>
+            <text>--&gt; Fdur</text>
             </Expression>
           <Chord>
             <eid>LCNyhu0DHDN_jZJIlu4Oj3F</eid>
@@ -18818,6 +18809,14 @@
               <string>4</string>
               </Note>
             <Note>
+              <eid>rm/zq2ZgxbL_3n0DMYK0pgF</eid>
+              <linkedTo>0FODe6L+T1H_ig95jYFN3PO</linkedTo>
+              <pitch>62</pitch>
+              <tpc>16</tpc>
+              <fret>3</fret>
+              <string>2</string>
+              </Note>
+            <Note>
               <eid>M8ueYjRg9ZB_0fAVBiDW04H</eid>
               <linkedTo>ees1jupfwF_xlzgm0tq24D</linkedTo>
               <pitch>53</pitch>
@@ -18833,14 +18832,6 @@
               <fret>0</fret>
               <string>0</string>
               </Note>
-            <Note>
-              <eid>rm/zq2ZgxbL_3n0DMYK0pgF</eid>
-              <linkedTo>0FODe6L+T1H_ig95jYFN3PO</linkedTo>
-              <pitch>62</pitch>
-              <tpc>16</tpc>
-              <fret>3</fret>
-              <string>2</string>
-              </Note>
             </Chord>
           <Chord>
             <eid>IVR1nJPmAlJ_ciF0dcJIwbK</eid>
@@ -18855,20 +18846,20 @@
               <string>4</string>
               </Note>
             <Note>
-              <eid>9PsVPpw5ItF_9z7LhpNOJtL</eid>
-              <linkedTo>S9GjUX5RqfH_+nex6s7I70H</linkedTo>
-              <pitch>55</pitch>
-              <tpc>15</tpc>
-              <fret>3</fret>
-              <string>1</string>
-              </Note>
-            <Note>
               <eid>x6AT0foMitJ_YaDBQLJj7RI</eid>
               <linkedTo>7jwIYs7NvAF_hqSmPIvY35H</linkedTo>
               <pitch>61</pitch>
               <tpc>21</tpc>
               <fret>2</fret>
               <string>2</string>
+              </Note>
+            <Note>
+              <eid>9PsVPpw5ItF_9z7LhpNOJtL</eid>
+              <linkedTo>S9GjUX5RqfH_+nex6s7I70H</linkedTo>
+              <pitch>55</pitch>
+              <tpc>15</tpc>
+              <fret>3</fret>
+              <string>1</string>
               </Note>
             <Note>
               <eid>UGxI5ADBAWB_H5G5As7onSO</eid>
@@ -18883,6 +18874,10 @@
         </Measure>
       <Measure>
         <voice>
+          <Expression>
+            <eid>J1fpRftf9CC_3GRerRk4OuB</eid>
+            <text>Dmi</text>
+            </Expression>
           <Chord>
             <eid>TlEfCfsVf+L_x1vCtUTHncE</eid>
             <linkedTo>sbbqJW6LnKF_onkzE4TomHG</linkedTo>
@@ -18963,6 +18958,14 @@
               <string>4</string>
               </Note>
             <Note>
+              <eid>cd9KZei6qzN_NhDSdykC1xE</eid>
+              <linkedTo>zonjf0EItiB_cZ5P2D2nCHE</linkedTo>
+              <pitch>62</pitch>
+              <tpc>16</tpc>
+              <fret>3</fret>
+              <string>2</string>
+              </Note>
+            <Note>
               <eid>UfEMY6kLZVE_24X5Yg+e1SP</eid>
               <linkedTo>PdNtMiKL4nB_o4mgWU1O1SC</linkedTo>
               <pitch>53</pitch>
@@ -18978,15 +18981,11 @@
               <fret>0</fret>
               <string>0</string>
               </Note>
-            <Note>
-              <eid>cd9KZei6qzN_NhDSdykC1xE</eid>
-              <linkedTo>zonjf0EItiB_cZ5P2D2nCHE</linkedTo>
-              <pitch>62</pitch>
-              <tpc>16</tpc>
-              <fret>3</fret>
-              <string>2</string>
-              </Note>
             </Chord>
+          <Expression>
+            <eid>5bR1f02vGeK_MZMgHpVdLKK</eid>
+            <text>--&gt; Gdur</text>
+            </Expression>
           <Chord>
             <eid>Koky1/hAnBC_r1g8lAItchH</eid>
             <linkedTo>h5kUdg/c/6D_a/jn7xwFmVD</linkedTo>
@@ -19004,6 +19003,14 @@
               <string>4</string>
               </Note>
             <Note>
+              <eid>JWU+2VWmdTL_Px1nMmtcUMK</eid>
+              <linkedTo>ScbvBlObpPJ_3ntjdSuqw4L</linkedTo>
+              <pitch>62</pitch>
+              <tpc>16</tpc>
+              <fret>3</fret>
+              <string>2</string>
+              </Note>
+            <Note>
               <eid>bLXkc84NCJC_dDGL6I/oP9O</eid>
               <linkedTo>09qeQLEyLnL_3+HqIBYNpcL</linkedTo>
               <pitch>57</pitch>
@@ -19018,14 +19025,6 @@
               <tpc>14</tpc>
               <fret>3</fret>
               <string>0</string>
-              </Note>
-            <Note>
-              <eid>JWU+2VWmdTL_Px1nMmtcUMK</eid>
-              <linkedTo>ScbvBlObpPJ_3ntjdSuqw4L</linkedTo>
-              <pitch>62</pitch>
-              <tpc>16</tpc>
-              <fret>3</fret>
-              <string>2</string>
               </Note>
             </Chord>
           </voice>
@@ -19242,20 +19241,20 @@
               <string>3</string>
               </Note>
             <Note>
-              <eid>JwF0a2nvDxI_LH34PyWF1HB</eid>
-              <linkedTo>AD+f1rLpaAH_xu5jBTIVZSO</linkedTo>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>3</fret>
-              <string>0</string>
-              </Note>
-            <Note>
               <eid>bPL1RE6G6LH_TEUTz+dEPZP</eid>
               <linkedTo>wn9JyMmChfH_mg2/LYxYmc</linkedTo>
               <pitch>52</pitch>
               <tpc>18</tpc>
               <fret>0</fret>
               <string>1</string>
+              </Note>
+            <Note>
+              <eid>JwF0a2nvDxI_LH34PyWF1HB</eid>
+              <linkedTo>AD+f1rLpaAH_xu5jBTIVZSO</linkedTo>
+              <pitch>60</pitch>
+              <tpc>14</tpc>
+              <fret>3</fret>
+              <string>0</string>
               </Note>
             </Chord>
           <Chord>
@@ -19292,20 +19291,20 @@
               <string>3</string>
               </Note>
             <Note>
-              <eid>U3+MJMBExjC_zGIVQ1airKN</eid>
-              <linkedTo>y+DGjRnEzhJ_elW8Px1tNiK</linkedTo>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>3</fret>
-              <string>0</string>
-              </Note>
-            <Note>
               <eid>YaFp45WQmNC_uOJBHje7QSP</eid>
               <linkedTo>xbkCmBd35r_yEP61cXsADL</linkedTo>
               <pitch>52</pitch>
               <tpc>18</tpc>
               <fret>0</fret>
               <string>1</string>
+              </Note>
+            <Note>
+              <eid>U3+MJMBExjC_zGIVQ1airKN</eid>
+              <linkedTo>y+DGjRnEzhJ_elW8Px1tNiK</linkedTo>
+              <pitch>60</pitch>
+              <tpc>14</tpc>
+              <fret>3</fret>
+              <string>0</string>
               </Note>
             </Chord>
           <Chord>
@@ -19375,6 +19374,10 @@
               <string>6</string>
               </Note>
             </Chord>
+          <Expression>
+            <eid>8zYk8Pzfl2L_E0F3b6YuING</eid>
+            <text>--&gt; Cdur</text>
+            </Expression>
           <Chord>
             <eid>T18YJ2+B1bP_gobspujlsV</eid>
             <linkedTo>6y4NWiUrChH_CsyVQ7o0s0I</linkedTo>
@@ -19430,6 +19433,10 @@
         </Measure>
       <Measure>
         <voice>
+          <Expression>
+            <eid>zqjo6PaHJ+D_3ffXd62/NMH</eid>
+            <text>Cdur</text>
+            </Expression>
           <Chord>
             <eid>n4w7eFYMMuL_P2GyEFjjfKP</eid>
             <linkedTo>WpJYSR2VKWI_hthClOiP0XG</linkedTo>
@@ -19944,6 +19951,14 @@
               <string>4</string>
               </Note>
             <Note>
+              <eid>lkuvsDwKT9P_NVj7FwU3POC</eid>
+              <linkedTo>7C69CgF+EDI_mhvgca90ZoL</linkedTo>
+              <pitch>56</pitch>
+              <tpc>10</tpc>
+              <fret>1</fret>
+              <string>3</string>
+              </Note>
+            <Note>
               <eid>AKErvda1RpI_qecbrOl4XFB</eid>
               <linkedTo>p7g3OsDLSX_jwqTY4pIbxP</linkedTo>
               <pitch>60</pitch>
@@ -19958,14 +19973,6 @@
               <tpc>13</tpc>
               <fret>1</fret>
               <string>1</string>
-              </Note>
-            <Note>
-              <eid>lkuvsDwKT9P_NVj7FwU3POC</eid>
-              <linkedTo>7C69CgF+EDI_mhvgca90ZoL</linkedTo>
-              <pitch>56</pitch>
-              <tpc>10</tpc>
-              <fret>1</fret>
-              <string>3</string>
               </Note>
             </Chord>
           <Chord>
@@ -19985,20 +19992,20 @@
               <string>4</string>
               </Note>
             <Note>
-              <eid>tXGcuA1ur5E_U2SzxgYrR0M</eid>
-              <linkedTo>7QlIDRoW3QI_OkmRvW80xsK</linkedTo>
-              <pitch>57</pitch>
-              <tpc>17</tpc>
-              <fret>0</fret>
-              <string>0</string>
-              </Note>
-            <Note>
               <eid>xiSyINrzivP_sUbXHRcL9zJ</eid>
               <linkedTo>+1Uez4UlTZK_yGrrcIENffB</linkedTo>
               <pitch>62</pitch>
               <tpc>16</tpc>
               <fret>3</fret>
               <string>2</string>
+              </Note>
+            <Note>
+              <eid>tXGcuA1ur5E_U2SzxgYrR0M</eid>
+              <linkedTo>7QlIDRoW3QI_OkmRvW80xsK</linkedTo>
+              <pitch>57</pitch>
+              <tpc>17</tpc>
+              <fret>0</fret>
+              <string>0</string>
               </Note>
             </Chord>
           </voice>
@@ -20110,6 +20117,14 @@
               <string>4</string>
               </Note>
             <Note>
+              <eid>ZccfVfpPh5_LdzEv72xJmE</eid>
+              <linkedTo>/NRbaRv6DQD_DY5+aL1wLRI</linkedTo>
+              <pitch>62</pitch>
+              <tpc>16</tpc>
+              <fret>3</fret>
+              <string>2</string>
+              </Note>
+            <Note>
               <eid>dYhd+fzP5FM_XPHrKFhN45D</eid>
               <linkedTo>4UOs2aAg7KI_gF8RNUU3zjH</linkedTo>
               <pitch>57</pitch>
@@ -20124,14 +20139,6 @@
               <tpc>14</tpc>
               <fret>3</fret>
               <string>0</string>
-              </Note>
-            <Note>
-              <eid>ZccfVfpPh5_LdzEv72xJmE</eid>
-              <linkedTo>/NRbaRv6DQD_DY5+aL1wLRI</linkedTo>
-              <pitch>62</pitch>
-              <tpc>16</tpc>
-              <fret>3</fret>
-              <string>2</string>
               </Note>
             </Chord>
           </voice>
@@ -20246,6 +20253,14 @@
               <string>3</string>
               </Note>
             <Note>
+              <eid>rZHdKT+BcdE_sIzDuPpbOQC</eid>
+              <linkedTo>marPOS9W+MP_EeH14sgezYK</linkedTo>
+              <pitch>62</pitch>
+              <tpc>16</tpc>
+              <fret>3</fret>
+              <string>2</string>
+              </Note>
+            <Note>
               <eid>YHuRIM8gZk_IR1L5jB5GMB</eid>
               <linkedTo>mrAkAugn7yL_ptfqk6qg6bJ</linkedTo>
               <pitch>55</pitch>
@@ -20260,14 +20275,6 @@
               <tpc>19</tpc>
               <fret>2</fret>
               <string>0</string>
-              </Note>
-            <Note>
-              <eid>rZHdKT+BcdE_sIzDuPpbOQC</eid>
-              <linkedTo>marPOS9W+MP_EeH14sgezYK</linkedTo>
-              <pitch>62</pitch>
-              <tpc>16</tpc>
-              <fret>3</fret>
-              <string>2</string>
               </Note>
             </Chord>
           </voice>
@@ -21142,20 +21149,20 @@
               <string>4</string>
               </Note>
             <Note>
-              <eid>5D/k2G2AIFD_fpvgntm2Af</eid>
-              <linkedTo>uAEGRH1uiZG_d6QsosSdMwE</linkedTo>
-              <pitch>57</pitch>
-              <tpc>17</tpc>
-              <fret>0</fret>
-              <string>0</string>
-              </Note>
-            <Note>
               <eid>sJKoPh3APHP_hqT0sRjU0dJ</eid>
               <linkedTo>EuYEeRXUPlK_uNuW/2tfZQM</linkedTo>
               <pitch>60</pitch>
               <tpc>14</tpc>
               <fret>1</fret>
               <string>2</string>
+              </Note>
+            <Note>
+              <eid>5D/k2G2AIFD_fpvgntm2Af</eid>
+              <linkedTo>uAEGRH1uiZG_d6QsosSdMwE</linkedTo>
+              <pitch>57</pitch>
+              <tpc>17</tpc>
+              <fret>0</fret>
+              <string>0</string>
               </Note>
             </Chord>
           </voice>
@@ -21275,20 +21282,20 @@
               <string>2</string>
               </Note>
             <Note>
-              <eid>eTS3ag6m7FB_ZKX3OuLcKdF</eid>
-              <linkedTo>lEmpusUL4fG_RnaJYw1J09G</linkedTo>
-              <pitch>60</pitch>
-              <tpc>14</tpc>
-              <fret>3</fret>
-              <string>0</string>
-              </Note>
-            <Note>
               <eid>2GojIR0AkyL_O5WoFy7QMuF</eid>
               <linkedTo>rPRMf9g6s+F_VNb5k798m1J</linkedTo>
               <pitch>55</pitch>
               <tpc>15</tpc>
               <fret>3</fret>
               <string>1</string>
+              </Note>
+            <Note>
+              <eid>eTS3ag6m7FB_ZKX3OuLcKdF</eid>
+              <linkedTo>lEmpusUL4fG_RnaJYw1J09G</linkedTo>
+              <pitch>60</pitch>
+              <tpc>14</tpc>
+              <fret>3</fret>
+              <string>0</string>
               </Note>
             </Chord>
           <Chord>
@@ -21304,20 +21311,20 @@
               <string>6</string>
               </Note>
             <Note>
-              <eid>4476tApj69P_2jATn5Y2W+D</eid>
-              <linkedTo>1rYAMC04Y7G_ZeRfXsjqLMN</linkedTo>
-              <pitch>62</pitch>
-              <tpc>16</tpc>
-              <fret>3</fret>
-              <string>2</string>
-              </Note>
-            <Note>
               <eid>+QYX7U3rN7B_EbQ2zIiak4B</eid>
               <linkedTo>aFUDjPIIkvB_3J+B3zHqVaL</linkedTo>
               <pitch>55</pitch>
               <tpc>15</tpc>
               <fret>0</fret>
               <string>3</string>
+              </Note>
+            <Note>
+              <eid>4476tApj69P_2jATn5Y2W+D</eid>
+              <linkedTo>1rYAMC04Y7G_ZeRfXsjqLMN</linkedTo>
+              <pitch>62</pitch>
+              <tpc>16</tpc>
+              <fret>3</fret>
+              <string>2</string>
               </Note>
             <Note>
               <eid>9oFijv2jJmE_JGv4RxukJ+O</eid>
